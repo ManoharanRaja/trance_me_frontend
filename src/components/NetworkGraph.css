@@ -1,0 +1,149 @@
+.network-graph {
+  height: 100%;
+  width: 100%;
+  position: relative;
+  background-color: #ffffff;
+}
+
+.cytoscape-container {
+  height: 100%;
+  width: 100%;
+  border: 1px solid #ddd;
+}
+
+.graph-controls {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.layout-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.layout-controls label {
+  font-weight: 500;
+  color: #2c3e50;
+}
+
+.layout-controls select {
+  padding: 0.25rem 0.5rem;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background: white;
+  font-size: 0.875rem;
+}
+
+.zoom-controls {
+  display: flex;
+  gap: 0.25rem;
+}
+
+.zoom-controls button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #ddd;
+  background: white;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  transition: all 0.2s;
+}
+
+.zoom-controls button:hover {
+  background-color: #f8f9fa;
+  border-color: #3498db;
+}
+
+.legend {
+  position: absolute;
+  bottom: 1rem;
+  left: 1rem;
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+  min-width: 150px;
+}
+
+.legend h4 {
+  margin: 0 0 0.5rem 0;
+  font-size: 1rem;
+  color: #2c3e50;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.legend-item:last-child {
+  margin-bottom: 0;
+}
+
+.legend-color {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.legend-color.table {
+  background-color: #e74c3c;
+}
+
+.legend-color.view {
+  background-color: #f39c12;
+}
+
+.legend-color.query {
+  background-color: #9b59b6;
+}
+
+.legend-color.dashboard {
+  background-color: #27ae60;
+}
+
+.legend-item span:last-child {
+  font-size: 0.875rem;
+  color: #2c3e50;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .graph-controls {
+    position: relative;
+    top: 0;
+    right: 0;
+    margin: 1rem;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .legend {
+    position: relative;
+    bottom: 0;
+    left: 0;
+    margin: 1rem;
+  }
+
+  .cytoscape-container {
+    height: calc(100vh - 200px);
+  }
+}
